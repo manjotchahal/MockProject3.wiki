@@ -7,8 +7,8 @@
 6. Repository Pattern
 
 ***
-### **Pivotal Tracker stories**\
-**.Data**
+### **Pivotal Tracker stories**
+\**.Data**
 1. access servicehub services
    * for now, use own dummy data
 2. refresh on data update
