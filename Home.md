@@ -2,8 +2,6 @@
 1. add snapshot model to db with dummy data (date, roomCount, userCount)
 2. be able to return single/multiple snapshots through API
 3. create new snapshots (of current db info) on request
-
-(lower priority)
 4. xUnit
 5. Dockerize Project
 6. Repository Pattern
