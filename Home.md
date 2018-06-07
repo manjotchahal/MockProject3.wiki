@@ -7,6 +7,8 @@
 4. Dockerize Project
 5. Repository Pattern
 
+--validations (good for now), testing for validation(ensure can't create bad models), design/architectural patterns, documentation 
+
 ***
 ### **Pivotal Tracker stories**  
 **.Data**
