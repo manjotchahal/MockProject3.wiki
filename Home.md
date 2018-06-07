@@ -1,4 +1,4 @@
-**Tasks:**
+### **Tasks:**
 1. add snapshot model to db with dummy data (date, roomCount, userCount)
 2. be able to return single/multiple snapshots through API
 3. create new snapshots (of current db info) on request
@@ -7,7 +7,7 @@
 6. Repository Pattern
 
 ***
-**Pivotal Tracker stories**\
+### **Pivotal Tracker stories**\
 **.Data**
 1. access servicehub services
    * for now, use own dummy data
