@@ -5,11 +5,11 @@
 
 (lower priority)
 4. xUnit
-5. Dockerize project 
-6. Repository pattern
+5. Dockerize Project
+6. Repository Pattern
 
-**Pivotal Tracker stories**
 ***
+**Pivotal Tracker stories**
 **.Data**
 1. access servicehub services
    * for now, use own dummy data
