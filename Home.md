@@ -1,5 +1,6 @@
 ### **Tasks:**
-1. add snapshot model to db with dummy data (date, roomCount, userCount)
+1. add snapshot model to db with dummy data (date, roomCount, userCount, location (fk?))
+   * separate location table?
 2. be able to return single/multiple snapshots through API
 3. create new snapshots (of current db info) on request
 4. xUnit
