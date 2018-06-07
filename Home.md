@@ -3,10 +3,9 @@
    * alternate
      * add snapshot model to db with dummy data (date, roomCount, userCount, location (fk?)). Separate location table?
 2. be able to return single/multiple snapshots through API
-3. create new snapshots (of current db info) on request
-4. xUnit
-5. Dockerize Project
-6. Repository Pattern
+3. xUnit
+4. Dockerize Project
+5. Repository Pattern
 
 ***
 ### **Pivotal Tracker stories**  
