@@ -1,5 +1,5 @@
 ### **Tasks:**
-1. Add "added" and "deleted" columns to servicehub models 
+1. Add "created" and "deleted" columns to servicehub models 
    * (done) but see if works properly
 2. Set up mock servicehub db / APIs while we don't have access??..
 3. Take in data from servicehub APIs as library models then map to context models to store in db
