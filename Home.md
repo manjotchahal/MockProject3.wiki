@@ -8,7 +8,7 @@
      * using joins, add new user/room with "added date" if doesn't exist in own db or add "deleted date" if no longer in servicehub data if "deleted date" not already set
    * cut down extra fields in models to store in db? don't need things like address, gender, etc...
 4. Snapshot model in db
-   * date stored as m-d-yyyy, truncate time?
+   * store date as m-d-yyyy & truncate time?
    * only supports current data from the time access is given. no historical data
    * location as fk? / separate location table?
 5. Mock snapshots table in db too?
