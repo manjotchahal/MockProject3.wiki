@@ -1,13 +1,21 @@
 ### **Tasks:**
 1. add "added" and "deleted" columns to servicehub models
-   * alternate
-     * add snapshot model to db with dummy data (date, roomCount, userCount, location (fk?)). Separate location table?
-2. be able to return single/multiple snapshots through API
-3. xUnit
-4. Dockerize Project
-5. Repository Pattern
+2. add snapshot model to db with dummy data (date, roomCount, userCount, location (fk?)). Separate location table?
+2. snapshot model in db
+   * date stored as m-d-yyyy, truncate time?
+2. Validations on parameters passed in to endpoints
+   * date is formatted as m-d-yyyy (already checked for in route)
+   * date/startDate >= earliest date in db
+   * endDate >= startDate
+   * if location not in db, give error or return all locations?
+3. Way to return snapshots based on different periods: daily, weekly, etc.
+4.
 
---validations (good for now), testing for validation(ensure can't create bad models), design/architectural patterns, documentation 
+1. xUnit Testing (model validations, controllers)
+3. Documentation
+2. Dockerize Project
+4. Push to repo with user story ids
+
 
 ***
 ### **Pivotal Tracker stories**  
