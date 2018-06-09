@@ -12,7 +12,7 @@
    * only supports current data from the time access is given. no historical data
    * location as fk? / separate location table?
 5. Mock snapshots table in db too?
-   * provide mock data to have realistic charts
+   * provide mock data to have more populated charts
 6. Validations on parameters passed in to endpoints
    * date is formatted as m-d-yyyy (already checked for in route)
    * date/startDate >= earliest date in db
