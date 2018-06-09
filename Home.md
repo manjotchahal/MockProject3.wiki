@@ -20,7 +20,7 @@
 6. fix/update services
    * fix both snapshotsrange services to return list of snapshots 
    * service should check snapshots db first to see if snapshot exists instead of having to recompute counts/create snapshot
-   * separate repeated actions like valid input check & compute counts into methods
+   * separate repeated actions like valid input check & compute counts into own methods
 7. way to return snapshots based on different periods: daily, weekly, etc.
 8. xUnit Testing (model validations, controllers)
 9. Documentation
