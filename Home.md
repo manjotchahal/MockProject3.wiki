@@ -2,7 +2,7 @@
 1. Add "created" and "deleted" columns to servicehub models 
    * (done) but see if works properly
 2. Set up mock servicehub db / APIs while we don't have access??..
-3. Take in data from servicehub APIs as library models then map to context models to store in db
+3. Take in data from servicehub APIs as (library models then map to?) context models to store in db
    * have to set fk relationships using navigation properties when reading in data to store
    * poll once a day at 12:00 am to create new daily snapshot for db
      * using joins, add new user/room with "added date" if doesn't exist in own db or add "deleted date" if no longer in servicehub data if "deleted date" not already set
